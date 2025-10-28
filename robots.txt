@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://smp.lung-chen.com/sitemap.xml
